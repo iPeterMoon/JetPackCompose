@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "385870939615",
+    "project_id": "practica8-8fc9936c",
+    "storage_bucket": "practica9proyectocompose.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385870939615:android:998329062908b9acc4306a",
+        "android_client_info": {
+          "package_name": "com.example.practica9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIoxdBw1-iNEepFWU7wzeC6ARUwAIJ3fo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
